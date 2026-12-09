@@ -8,7 +8,7 @@ on:
 jobs:
   macos:
     name: build (macOS)
-    runs-on: macos-14
+    runs-on: macos-15
     steps:
       - uses: actions/checkout@v7
         with:
@@ -22,8 +22,13 @@ jobs:
         with:
           node-version: 24
 
+      # Without an explicit deployment target the binaries require the runner's
+      # own macOS version. Every release so far was built on macos-14 and runs
+      # on macOS 14.0 or later; keep that on the macos-15 runner. The
+      # CMAKE_OSX_DEPLOYMENT_TARGET line in CMakeLists.txt comes after
+      # project(), so it does not take effect.
       - name: Configure
-        run: cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+        run: cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_DEPLOYMENT_TARGET=14.0
 
       - name: Build Sfizioso Player and tests (VST3 / AU / Standalone)
         run: cmake --build build --config Release
