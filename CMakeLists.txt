@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.22)
 
 project(SfiziosoPlayer VERSION 1.0.0 LANGUAGES C CXX)
 # Native plugin formats require numeric versions; expose the prerelease in the UI.
-set(SFIZIOSO_PLAYER_RELEASE_VERSION "1.0.0-rc.1")
+set(SFIZIOSO_PLAYER_RELEASE_VERSION "1.0.0-rc.2")
 
 # Keep the whole dependency tree on at least C++17. The vendored sfizioso
 # CMake defaults to C++14 when it owns the cache, but its current sources use

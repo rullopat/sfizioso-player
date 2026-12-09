@@ -314,8 +314,9 @@ whole zone and global view, while Program Change on Member Channels is ignored.
 
 ## Release candidate
 
-See the [RC1 release notes and compatibility checks](docs/releases/1.0.0-rc.1.md)
-before testing this candidate in existing DAW projects.
+See the [RC2 release notes and compatibility checks](docs/releases/1.0.0-rc.2.md)
+before testing this candidate in existing DAW projects. The
+[RC1 notes](docs/releases/1.0.0-rc.1.md) still apply.
 
 ## Build
 
