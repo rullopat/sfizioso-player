@@ -8,6 +8,11 @@ engine — an independent, MPE-capable fork of sfizz.
 
 ![Sfizioso Player UI](docs/assets/sfizioso-player-ui.png)
 
+**Want to make your own instruments?**
+[Sfizioso Autosampler](https://github.com/rullopat/sfizioso-autosampler) samples a
+hardware synth or a plugin instrument and exports an SFZ or `.sfzbundle` file you
+can open in Sfizioso Player. It is open source and currently macOS only.
+
 ## What's here
 
 | Path | What | License |
@@ -281,8 +286,8 @@ by the generic Player.
 For the detailed contract and authoring validation, see the
 [v1 specification](docs/spec/sfz-instrument-manifest-v1.md) and
 [JSON Schema](docs/spec/sfz-instrument-manifest-v1.schema.json).
-Sample Machine export, branded-rompler integration, `image_controls` fallback,
-optional SFZ discovery opcodes, and a generic preset browser remain follow-ups.
+Sfizioso Autosampler export, `image_controls` fallback, optional SFZ discovery
+opcodes, and a generic preset browser remain follow-ups.
 
 ## Fixed-channel SFZ routing
 
@@ -401,5 +406,5 @@ These components are covered by [BSD-2-Clause](LICENSE-BSD-2-Clause.txt), with
 explicit SPDX identifiers on the extracted presentation sources. Preserve the
 copyright notice and licence conditions. JUCE and other dependencies retain
 their own licences; extracting this feature does not change those terms.
-Sample Machine and branded products still need their own consumer integration
-and a pin update to this release.
+Sfizioso Autosampler already uses this release, but does not export instrument
+manifests yet.
