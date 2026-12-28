@@ -8,6 +8,11 @@ engine — an independent, MPE-capable fork of sfizz.
 
 ![Sfizioso Player UI](docs/assets/sfizioso-player-ui.png)
 
+**Want to make your own instruments?**
+[Sample Machine](https://github.com/rullopat/sample-machine) samples a hardware
+synth or a plugin instrument and exports an SFZ or `.sfzbundle` file you can open
+in Sfizioso Player. It is open source and currently macOS only.
+
 ## What's here
 
 | Path | What | License |
